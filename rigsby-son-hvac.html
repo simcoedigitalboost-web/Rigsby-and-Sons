@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rigsby & Son Heating & Air | Bowling Green, KY | 40 Years of Trusted Service</title>
+    <meta name="description" content="Family-owned HVAC service in Bowling Green, KY since 1984. Heating, cooling, and air conditioning repair, maintenance, and installation. If it can be fixed, we'll fix it.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #1a2744;
+            --navy-light: #243352;
+            --copper: #c17f59;
+            --copper-light: #d4956f;
+            --cream: #faf8f5;
+            --cream-dark: #f0ebe3;
+            --text: #2d3748;
+            --text-light: #64748b;
+            --white: #ffffff;
+            --shadow-sm: 0 1px 3px rgba(26,39,68,0.08);
+            --shadow-md: 0 4px 12px rgba(26,39,68,0.1);
+            --shadow-lg: 0 8px 30px rgba(26,39,68,0.12);
+            --radius: 8px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--cream);
+        }
+
+        h1, h2, h3 {
+            font-family: 'DM Serif Display', Georgia, serif;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ========== HEADER ========== */
+        .header {
+            background: var(--navy);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow-md);
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            color: var(--white);
+        }
+
+        .logo-name {
+            font-family: 'DM Serif Display', Georgia, serif;
+            font-size: 1.25rem;
+            letter-spacing: 0.5px;
+        }
+
+        .logo-tagline {
+            font-size: 0.7rem;
+            color: var(--copper-light);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-top: 2px;
+        }
+
+        .header-cta {
+            background: var(--copper);
+            color: var(--white);
+            padding: 0.6rem 1rem;
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: background 0.2s ease;
+        }
+
+        .header-cta:hover {
+            background: var(--copper-light);
+        }
+
+        /* ========== HERO ========== */
+        .hero {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            padding: 3rem 1.5rem 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(193,127,89,0.2);
+            border: 1px solid var(--copper);
+            color: var(--copper-light);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 2.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            color: rgba(255,255,255,0.8);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .hero-phone {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: var(--copper);
+            color: var(--white);
+            padding: 1rem 2rem;
+            border-radius: var(--radius);
+            font-size: 1.25rem;
+            font-weight: 700;
+            box-shadow: 0 4px 20px rgba(193,127,89,0.4);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .hero-phone:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(193,127,89,0.5);
+        }
+
+        .hero-phone-icon {
+            width: 24px;
+            height: 24px;
+            background: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-phone-icon::before {
+            content: '';
+            width: 12px;
+            height: 12px;
+            background: var(--copper);
+            border-radius: 2px;
+            transform: rotate(15deg);
+        }
+
+        /* ========== TRUST BAR ========== */
+        .trust-bar {
+            background: var(--white);
+            padding: 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .trust-item {
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+        .trust-number {
+            font-family: 'DM Serif Display', Georgia, serif;
+            font-size: 2rem;
+            color: var(--navy);
+        }
+
+        .trust-label {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* ========== SERVICES ========== */
+        .services {
+            padding: 4rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-label {
+            display: inline-block;
+            color: var(--copper);
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--navy);
+        }
+
+        .services-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            transition: box-shadow 0.2s ease, transform 0.2s ease;
+            border: 1px solid rgba(26,39,68,0.05);
+        }
+
+        .service-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .service-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            border-radius: var(--radius);
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .service-icon::after {
+            content: '';
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--copper-light);
+            border-radius: 50%;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            color: var(--navy);
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* ========== WHY US ========== */
+        .why-us {
+            background: var(--navy);
+            padding: 4rem 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .why-us::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(193,127,89,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .why-us-inner {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .why-us .section-label {
+            color: var(--copper-light);
+        }
+
+        .why-us .section-title {
+            color: var(--white);
+            margin-bottom: 2rem;
+        }
+
+        .why-list {
+            list-style: none;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 1rem;
+            padding: 1.25rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .why-item:last-child {
+            border-bottom: none;
+        }
+
+        .why-check {
+            flex-shrink: 0;
+            width: 28px;
+            height: 28px;
+            background: var(--copper);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .why-check::after {
+            content: '';
+            width: 10px;
+            height: 6px;
+            border-left: 2px solid var(--white);
+            border-bottom: 2px solid var(--white);
+            transform: rotate(-45deg) translateY(-1px);
+        }
+
+        .why-text h4 {
+            color: var(--white);
+            font-family: 'Source Sans 3', sans-serif;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .why-text p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.95rem;
+        }
+
+        /* ========== REVIEWS ========== */
+        .reviews {
+            padding: 4rem 0;
+            background: var(--cream-dark);
+            overflow: hidden;
+        }
+
+        .reviews .section-header {
+            padding: 0 1.5rem;
+        }
+
+        .reviews-track-container {
+            position: relative;
+            margin-top: 2rem;
+        }
+
+        .reviews-track {
+            display: flex;
+            gap: 1.5rem;
+            animation: scroll 60s linear infinite;
+            width: max-content;
+        }
+
+        .reviews-track:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .review-card {
+            flex-shrink: 0;
+            width: 320px;
+            background: var(--white);
+            padding: 1.75rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(26,39,68,0.05);
+        }
+
+        .review-stars {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 1rem;
+        }
+
+        .star {
+            width: 18px;
+            height: 18px;
+            background: var(--copper);
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+        }
+
+        .review-text {
+            color: var(--text);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 1.25rem;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .review-avatar {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .review-name {
+            font-weight: 600;
+            color: var(--navy);
+            font-size: 0.95rem;
+        }
+
+        .review-date {
+            color: var(--text-light);
+            font-size: 0.8rem;
+        }
+
+        /* ========== CTA SECTION ========== */
+        .cta-section {
+            padding: 4rem 1.5rem;
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .cta-section .section-title {
+            margin-bottom: 1rem;
+        }
+
+        .cta-section p {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .cta-phone {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: var(--navy);
+            color: var(--white);
+            padding: 1.25rem 2.5rem;
+            border-radius: var(--radius);
+            font-size: 1.5rem;
+            font-weight: 700;
+            box-shadow: var(--shadow-lg);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .cta-phone:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(26,39,68,0.2);
+        }
+
+        .cta-note {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            background: var(--navy);
+            color: var(--white);
+            padding: 3rem 1.5rem 2rem;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-main {
+            display: grid;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-brand .logo-name {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-brand p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.95rem;
+            max-width: 300px;
+        }
+
+        .footer-contact h4 {
+            font-family: 'Source Sans 3', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--copper-light);
+            margin-bottom: 1rem;
+        }
+
+        .footer-contact p {
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .footer-contact a {
+            color: var(--white);
+            font-weight: 600;
+        }
+
+        .footer-hours h4 {
+            font-family: 'Source Sans 3', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--copper-light);
+            margin-bottom: 1rem;
+        }
+
+        .footer-hours p {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.95rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            color: rgba(255,255,255,0.5);
+            font-size: 0.85rem;
+        }
+
+        .footer-license {
+            margin-top: 0.5rem;
+            font-size: 0.8rem;
+        }
+
+        /* ========== TABLET+ ========== */
+        @media (min-width: 640px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .trust-bar {
+                gap: 3rem;
+            }
+
+            .trust-number {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .review-card {
+                width: 360px;
+            }
+
+            .footer-main {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* ========== DESKTOP ========== */
+        @media (min-width: 1024px) {
+            .header {
+                padding: 1rem 2rem;
+            }
+
+            .hero {
+                padding: 5rem 2rem 6rem;
+            }
+
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+
+            .services {
+                padding: 5rem 2rem;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .why-us {
+                padding: 5rem 2rem;
+            }
+
+            .reviews {
+                padding: 5rem 0;
+            }
+
+            .cta-section {
+                padding: 5rem 2rem;
+            }
+
+            .footer {
+                padding: 4rem 2rem 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-name">Rigsby & Son</div>
+                <div class="logo-tagline">Heating & Air Conditioning</div>
+            </div>
+            <a href="tel:270-842-2370" class="header-cta">Call Now</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Serving Bowling Green Since 1984</div>
+            <h1>If It Can Be Fixed, We'll Fix It</h1>
+            <p>Four decades of honest, reliable HVAC service for your home and business. Family-owned, locally trusted.</p>
+            <a href="tel:270-842-2370" class="hero-phone">
+                <span class="hero-phone-icon"></span>
+                (270) 842-2370
+            </a>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="trust-bar">
+        <div class="trust-item">
+            <div class="trust-number">40+</div>
+            <div class="trust-label">Years in Business</div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-number">24/7</div>
+            <div class="trust-label">Emergency Service</div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-number">100%</div>
+            <div class="trust-label">Satisfaction</div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="services">
+        <div class="section-header">
+            <div class="section-label">What We Do</div>
+            <h2 class="section-title">Complete HVAC Services</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"></div>
+                <h3>Heating Repair</h3>
+                <p>Furnace not working? We diagnose and repair all makes and models. Fast, reliable service when you need it most.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"></div>
+                <h3>AC Service</h3>
+                <p>Stay cool in Kentucky summers. Expert air conditioning repair, maintenance, and system optimization.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"></div>
+                <h3>System Installation</h3>
+                <p>New construction or replacement? We'll help you choose and install the right system for your needs and budget.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"></div>
+                <h3>Maintenance Plans</h3>
+                <p>Prevent costly breakdowns with regular tune-ups. Keep your system running efficiently year-round.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="why-us">
+        <div class="why-us-inner">
+            <div class="section-header">
+                <div class="section-label">Why Choose Us</div>
+                <h2 class="section-title">The Rigsby Difference</h2>
+            </div>
+            <ul class="why-list">
+                <li class="why-item">
+                    <div class="why-check"></div>
+                    <div class="why-text">
+                        <h4>Honest Diagnosis</h4>
+                        <p>We'll never sell you something you don't need. If it can be repaired, we'll repair it.</p>
+                    </div>
+                </li>
+                <li class="why-item">
+                    <div class="why-check"></div>
+                    <div class="why-text">
+                        <h4>Fair, Upfront Pricing</h4>
+                        <p>No surprise fees. We quote the job before we start and stick to it.</p>
+                    </div>
+                </li>
+                <li class="why-item">
+                    <div class="why-check"></div>
+                    <div class="why-text">
+                        <h4>40 Years of Experience</h4>
+                        <p>We've seen it all. Complex problems others can't solve? That's our specialty.</p>
+                    </div>
+                </li>
+                <li class="why-item">
+                    <div class="why-check"></div>
+                    <div class="why-text">
+                        <h4>Same-Day Service</h4>
+                        <p>When your heat goes out in January, you can't wait. We respond fast.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews">
+        <div class="section-header">
+            <div class="section-label">Customer Reviews</div>
+            <h2 class="section-title">What Bowling Green Says</h2>
+        </div>
+        <div class="reviews-track-container">
+            <div class="reviews-track" id="reviewsTrack">
+                <!-- Reviews will be duplicated by JS for infinite scroll -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <h2 class="section-title">Ready to Get Comfortable?</h2>
+        <p>Whether it's a quick repair or a full system replacement, we're here to help. Call us today for honest advice and fair pricing.</p>
+        <a href="tel:270-842-2370" class="cta-phone">(270) 842-2370</a>
+        <p class="cta-note">Available Monday - Friday, 7am - 4:30pm<br>Emergency service available</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="logo-name">Rigsby & Son</div>
+                    <p>Family-owned heating and air conditioning service, proudly serving Bowling Green and Warren County since 1984.</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><a href="tel:270-842-2370">(270) 842-2370</a></p>
+                    <p>852 E 10th Avenue</p>
+                    <p>Bowling Green, KY 42101</p>
+                </div>
+                <div class="footer-hours">
+                    <h4>Hours</h4>
+                    <p>Monday - Friday: 7:00am - 4:30pm</p>
+                    <p>Saturday: By Appointment</p>
+                    <p>24/7 Emergency Service Available</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rigsby & Son Heating & Air Conditioning. All rights reserved.</p>
+                <p class="footer-license">Licensed & Insured | Bowling Green, Kentucky</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Review data
+        const reviews = [
+            {
+                text: "The absolute best heating and cooling service in Bowling Green. Fair, honest, prompt and delivers quality work. If it can be fixed they will fix it and not tell you you need a new unit. Mr. Dean is a true professional.",
+                author: "Sarah M.",
+                date: "2 weeks ago",
+                initials: "SM"
+            },
+            {
+                text: "Had a 50 plus year old furnace that another company said couldn't be fixed. Rigsby spent an hour taking it apart, did the necessary work, and it runs great again. They know what they're doing.",
+                author: "James T.",
+                date: "1 month ago",
+                initials: "JT"
+            },
+            {
+                text: "Called on a freezing Saturday night and they came out first thing Sunday morning. Fixed our heater fast and the price was more than fair. This is how business should be done.",
+                author: "Michelle R.",
+                date: "3 weeks ago",
+                initials: "MR"
+            },
+            {
+                text: "We've used Rigsby for over 15 years. They installed our original system and have maintained it ever since. Never tried to upsell us on something we didn't need.",
+                author: "Robert K.",
+                date: "1 month ago",
+                initials: "RK"
+            },
+            {
+                text: "Honest, reliable, and reasonably priced. They diagnosed a problem two other companies missed. Our AC has been running perfectly ever since.",
+                author: "Linda H.",
+                date: "2 months ago",
+                initials: "LH"
+            },
+            {
+                text: "Fast response time and great communication. They called when they were on their way and explained everything before starting work. No surprises on the bill.",
+                author: "David P.",
+                date: "3 weeks ago",
+                initials: "DP"
+            },
+            {
+                text: "My elderly mother's heat went out during a cold snap. Rigsby came out within hours and fixed it same day. They even checked on her the next day. That's the kind of service you can't find anymore.",
+                author: "Karen W.",
+                date: "1 month ago",
+                initials: "KW"
+            },
+            {
+                text: "Had three companies give me quotes for a new system. Rigsby was the only one who actually looked at fixing the existing unit first. Saved me thousands.",
+                author: "Michael B.",
+                date: "2 months ago",
+                initials: "MB"
+            },
+            {
+                text: "Professional, punctual, and polite. They put down drop cloths and cleaned up after themselves. It's the little things that matter.",
+                author: "Nancy C.",
+                date: "1 month ago",
+                initials: "NC"
+            },
+            {
+                text: "Been using them for my rental properties for years. They're always fair and get the job done right the first time. Wouldn't trust anyone else.",
+                author: "Tom S.",
+                date: "3 months ago",
+                initials: "TS"
+            },
+            {
+                text: "Our AC died in July during a heat wave. Rigsby squeezed us in same day when other companies were booking a week out. Lifesavers.",
+                author: "Jennifer L.",
+                date: "5 months ago",
+                initials: "JL"
+            },
+            {
+                text: "The technician took time to explain what was wrong and showed me how to prevent the issue in the future. No condescension, just helpful advice.",
+                author: "Chris D.",
+                date: "2 months ago",
+                initials: "CD"
+            },
+            {
+                text: "Fourth generation Bowling Green family here. Rigsby has been our go-to since my parents' time. Consistent quality for decades.",
+                author: "Patricia N.",
+                date: "1 month ago",
+                initials: "PN"
+            },
+            {
+                text: "Called at 6am when our furnace quit. They were at our door by 8. Fixed a simple part and only charged us for the part. Incredible integrity.",
+                author: "Steve G.",
+                date: "2 weeks ago",
+                initials: "SG"
+            },
+            {
+                text: "New homeowner here. Asked around for HVAC recommendations and everyone said Rigsby. Now I know why. Fair prices, quality work.",
+                author: "Amanda F.",
+                date: "1 month ago",
+                initials: "AF"
+            },
+            {
+                text: "They serviced our commercial building's HVAC system. Professional crew, minimal disruption to our business, and competitive pricing.",
+                author: "Richard M.",
+                date: "2 months ago",
+                initials: "RM"
+            },
+            {
+                text: "Rare to find a company that still does business the old-fashioned way. Handshake, fair price, quality work. Rigsby is that company.",
+                author: "Betty J.",
+                date: "3 months ago",
+                initials: "BJ"
+            },
+            {
+                text: "Had a weird noise coming from our unit. Other companies wanted to replace the whole thing. Rigsby found a loose part and tightened it. Cost me $75.",
+                author: "Mark E.",
+                date: "1 month ago",
+                initials: "ME"
+            },
+            {
+                text: "Trustworthy, knowledgeable, and always on time. What more could you ask for? Five stars isn't enough.",
+                author: "Donna V.",
+                date: "2 weeks ago",
+                initials: "DV"
+            },
+            {
+                text: "They installed our new heat pump last year and have been out twice for seasonal maintenance. System runs like a dream. Highly recommend.",
+                author: "Paul A.",
+                date: "1 month ago",
+                initials: "PA"
+            }
+        ];
+
+        // Build review cards
+        function createReviewCard(review) {
+            return `
+                <div class="review-card">
+                    <div class="review-stars">
+                        <div class="star"></div>
+                        <div class="star"></div>
+                        <div class="star"></div>
+                        <div class="star"></div>
+                        <div class="star"></div>
+                    </div>
+                    <p class="review-text">"${review.text}"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">${review.initials}</div>
+                        <div>
+                            <div class="review-name">${review.author}</div>
+                            <div class="review-date">${review.date}</div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Initialize infinite scroll
+        function initReviews() {
+            const track = document.getElementById('reviewsTrack');
+            const reviewsHTML = reviews.map(createReviewCard).join('');
+            // Duplicate for seamless infinite scroll
+            track.innerHTML = reviewsHTML + reviewsHTML;
+        }
+
+        initReviews();
+    </script>
+</body>
+</html>
